@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Xpensive | أزياء نسائية فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splash" class="splash"><img src="images/logo.png" alt="Xpensive"><span>Xpensive</span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="bg-animation"><span></span><span></span><span></span><span></span></div>
+
+  <header class="navbar">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Xpensive Logo"></a>
+    <nav id="mainNav">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="shop.html">المنتجات</a>
+      <a href="collections.html">الكولكشنز</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <div class="nav-icons">
+      <button class="icon-btn dark-toggle" type="button" aria-label="تبديل الوضع الليلي"><i class="fa-solid fa-moon"></i></button>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="السلة"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge" id="cartBadge">0</span></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-text">
+        <h1>Xpensive</h1>
+        <p class="subtitle">Stylish Fashion and More</p>
+        <p class="desc">اكتشفي أزياء نسائية بتفاصيل راقية، خامات مريحة، ولمسة وردية فاخرة تناسب خروجاتك اليومية ومناسباتك الخاصة.</p>
+        <div class="hero-buttons">
+          <a href="shop.html" class="primary-btn">تسوقي الآن</a>
+          <a href="collection-page.html?id=eid-2026" class="secondary-btn">كولكشن العيد</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.png" alt="Xpensive fashion" onerror="this.onerror=null;this.src='images/product-1.png'">
+      </div>
+    </section>
+
+    <section class="features reveal">
+      <div class="feature-box"><i class="fa-solid fa-truck-fast"></i><h3>توصيل سريع</h3><p>لكل المحافظات</p></div>
+      <div class="feature-box"><i class="fa-solid fa-shield-heart"></i><h3>جودة مضمونة</h3><p>خامات مختارة بعناية</p></div>
+      <div class="feature-box"><i class="fa-solid fa-arrow-rotate-left"></i><h3>استبدال سهل</h3><p>خلال 7 أيام</p></div>
+      <div class="feature-box"><i class="fa-solid fa-lock"></i><h3>طلب آمن</h3><p>تأكيد عبر واتساب</p></div>
+    </section>
+
+    <section class="products reveal">
+      <div class="section-title">منتجات مميزة</div>
+      <div class="products-grid featured-products">
+        <article class="product-card">
+          <div class="product-image"><a href="product.html?id=ab-1"><img src="images/abayas/product-1.png" alt="عباية مودرن" onerror="this.onerror=null;this.src='images/placeholder.png'"></a></div>
+          <div class="product-info"><h3>عباية مودرن</h3><p>تصميم أنيق ومريح</p><div class="price">EGP 950</div><button onclick="location.href='product.html?id=ab-1'">اطلبي الآن</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><a href="product.html?id=dr-1"><img src="images/dresses/product-1.png" alt="فستان كاجوال" onerror="this.onerror=null;this.src='images/placeholder.png'"></a></div>
+          <div class="product-info"><h3>فستان كاجوال</h3><p>ستايل يومي هادي</p><div class="price">EGP 780</div><button onclick="location.href='product.html?id=dr-1'">اطلبي الآن</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><a href="product.html?id=jk-1"><img src="images/jackets/product-1.png" alt="بليزر شيك" onerror="this.onerror=null;this.src='images/placeholder.png'"></a></div>
+          <div class="product-info"><h3>جاكت شيك</h3><p>خامة فاخرة للمشاوير</p><div class="price">EGP 1200</div><button onclick="location.href='product.html?id=jk-1'">اطلبي الآن</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="all-products-section reveal">
+      <div class="section-title">كل المنتجات</div>
+      <div class="all-products-grid" id="allProductsGrid"></div>
+    </section>
+
+    <section class="eid-collection-section reveal">
+      <div class="eid-collection-header">
+        <h2>كولكشن العيد <span>Eid Collection</span></h2>
+        <p>إطلالة عيدية مميزة بلمسة هادئة وفاخرة — أحدث تصاميم Xpensive لعيد 2026</p>
+      </div>
+      <div class="eid-cover">
+        <img src="images/hero.png" alt="كولكشن العيد">
+        <div class="eid-cover-overlay">
+          <a href="collection-page.html?id=eid-2026" class="primary-btn">شوفي الكولكشن</a>
+        </div>
+      </div>
+      <div class="eid-products-grid" id="eidProductsGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-box"><h2>Xpensive</h2><p>Stylish Fashion and More</p></div>
+      <div class="footer-box"><h3>العنوان</h3><p>شارع جسر المشروع بجوار طيور الجنة</p><p>El Shohada, Egypt</p></div>
+      <div class="footer-box"><h3>تواصل</h3><a href="tel:01093337455">010 93337455</a><a href="https://www.facebook.com/Xpensive1.1" target="_blank" rel="noopener">Facebook Page</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 Xpensive - All Rights Reserved</div>
+  </footer>
+
+  <button id="backToTop" class="back-to-top" type="button" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+  <div id="toast" class="toast"></div>
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

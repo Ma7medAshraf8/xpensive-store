@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا - Xpensive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="bg-animation"><span></span><span></span><span></span><span></span></div>
+  <header class="navbar">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Xpensive Logo"></a>
+    <nav id="mainNav">
+      <a href="index.html">الرئيسية</a>
+      <a href="shop.html">المنتجات</a>
+      <a href="collections.html">الكولكشنز</a>
+      <a href="contact.html" class="active">تواصل</a>
+    </nav>
+    <div class="nav-icons">
+      <button class="icon-btn dark-toggle" type="button" aria-label="تبديل الوضع الليلي"><i class="fa-solid fa-moon"></i></button>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="السلة"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge">0</span></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main class="contact-page reveal">
+    <section class="page-hero glass-panel">
+      <h1>تواصلي معنا</h1>
+      <p>جاهزين نساعدك في المقاسات، الطلبات، وأي تفاصيل تخص لوكك القادم.</p>
+    </section>
+    <section class="contact-grid">
+      <form class="contact-form glass-panel" onsubmit="sendContact(event)">
+        <input id="contactName" type="text" placeholder="الاسم" required>
+        <input id="contactEmail" type="email" placeholder="الإيميل" required>
+        <textarea id="contactMessage" rows="6" placeholder="رسالتك" required></textarea>
+        <div class="form-actions">
+          <button class="primary-btn" type="submit">إرسال واتساب</button>
+          <a class="secondary-btn" href="mailto:xpensive.store@example.com">إرسال إيميل</a>
+        </div>
+      </form>
+      <div class="contact-info glass-panel">
+        <h2>بيانات التواصل</h2>
+        <p><i class="fa-solid fa-phone"></i> <a href="tel:01093337455">010 93337455</a></p>
+        <p><i class="fa-brands fa-facebook"></i> <a href="https://www.facebook.com/Xpensive1.1" target="_blank" rel="noopener">Xpensive Facebook</a></p>
+        <p><i class="fa-solid fa-clock"></i> يوميا من 12 ظهرا حتى 11 مساء</p>
+        <p><i class="fa-solid fa-location-dot"></i> شارع جسر المشروع بجوار طيور الجنة، الشهداء</p>
+      </div>
+    </section>
+    <iframe class="map-frame glass-panel" title="Xpensive location" loading="lazy" src="https://www.google.com/maps?q=El%20Shohada%20Egypt&output=embed"></iframe>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-box"><h2>Xpensive</h2><p>Stylish Fashion and More</p></div>
+      <div class="footer-box"><h3>العنوان</h3><p>شارع جسر المشروع بجوار طيور الجنة</p><p>El Shohada, Egypt</p></div>
+      <div class="footer-box"><h3>تواصل</h3><a href="tel:01093337455">010 93337455</a><a href="https://www.facebook.com/Xpensive1.1" target="_blank" rel="noopener">Facebook Page</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 Xpensive - All Rights Reserved</div>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+  <div id="toast" class="toast"></div>
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

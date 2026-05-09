@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سلة المشتريات - Xpensive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="bg-animation"><span></span><span></span><span></span><span></span></div>
+  <header class="navbar">
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Xpensive Logo"></a>
+    <nav id="mainNav">
+      <a href="index.html">الرئيسية</a>
+      <a href="shop.html">المنتجات</a>
+      <a href="collections.html">الكولكشنز</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <div class="nav-icons">
+      <button class="icon-btn dark-toggle" type="button" aria-label="تبديل الوضع الليلي"><i class="fa-solid fa-moon"></i></button>
+      <a class="icon-btn" href="wishlist.html" aria-label="المفضلة"><i class="fa-regular fa-heart"></i></a>
+      <a class="icon-btn cart-link" href="cart.html" aria-label="السلة"><i class="fa-solid fa-bag-shopping"></i><span class="cart-badge">0</span></a>
+      <button class="icon-btn menu-toggle" type="button" aria-label="القائمة"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main class="cart-page reveal">
+    <h1>سلة المشتريات</h1>
+    <div class="cart-container">
+      <div id="cartItems" class="cart-items-list"></div>
+      <aside class="order-summary">
+        <h2>ملخص الطلب</h2>
+        <div class="summary-row"><span>التوصيل</span><span>يحدد لاحقا</span></div>
+        <div class="coupon-box"><input id="couponCode" type="text" placeholder="كود الخصم"><button type="button" onclick="applyCoupon()">تطبيق</button></div>
+        <div class="summary-row discount-row"><span>الخصم</span><span><span id="discountValue">0</span> EGP</span></div>
+        <div class="summary-total"><span>الإجمالي</span><span><span id="totalPrice">0</span> EGP</span></div>
+        <input id="customerName" type="text" placeholder="الاسم">
+        <input id="customerPhone" type="tel" placeholder="رقم الهاتف المصري">
+        <input id="customerAddress" type="text" placeholder="العنوان">
+        <button class="checkout-btn" onclick="checkoutOrder()">إتمام الطلب عبر واتساب</button>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-box"><h2>Xpensive</h2><p>Stylish Fashion and More</p></div>
+      <div class="footer-box"><h3>العنوان</h3><p>شارع جسر المشروع بجوار طيور الجنة</p><p>El Shohada, Egypt</p></div>
+      <div class="footer-box"><h3>تواصل</h3><a href="tel:01093337455">010 93337455</a><a href="https://www.facebook.com/Xpensive1.1" target="_blank" rel="noopener">Facebook Page</a></div>
+    </div>
+    <div class="footer-bottom">© 2026 Xpensive - All Rights Reserved</div>
+  </footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+  <div id="toast" class="toast"></div>
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
